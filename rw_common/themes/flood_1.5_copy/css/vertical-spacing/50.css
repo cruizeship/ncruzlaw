@@ -1,0 +1,23 @@
+/* @option user-selected vertical spacing settings */
+
+.spacer {
+	height: 50px;
+}
+
+#upperHorizontalBar,
+#middleHorizontalBar,
+#lowerHorizontalBar {
+	margin-top: 50px;
+}
+
+#siteSlogan,
+#contentContainer {
+	margin-top: 50px;
+	margin-bottom: 50px;
+}
+
+.blog-entry-body,
+.filesharing-item {
+	padding-bottom: 50px;
+	margin-bottom: 50px;
+}

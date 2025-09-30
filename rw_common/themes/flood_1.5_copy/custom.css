@@ -1,0 +1,22 @@
+#rcCart {
+	position: absolute !important;
+	top: 0;
+	left: 0;
+}
+
+.specialLinks a {
+	color: #4c4c4c !important;
+}
+
+.specialLinks a:visited {
+	color: #4c4c4c !important;
+}
+
+.specialLinks a:hover {
+	color: #0066ff !important;
+	text-decoration: underline !important;
+}
+
+.specialLinks a:active {
+	color: #0066ff !important;
+}

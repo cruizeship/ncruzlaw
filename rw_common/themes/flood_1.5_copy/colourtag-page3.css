@@ -1,0 +1,383 @@
+body {
+	background-color: #FFFFFF;
+}
+
+header {
+	border-bottom: 1px solid #EAEAEA;
+}
+
+a:link {
+	color: #006699;
+} 
+
+a:visited {
+	color: #006699;
+}
+
+a:hover {
+	color: #993300;
+}
+
+a:active {
+	color: #993300;
+}
+
+#upperHorizontalBar {
+	background-color: #E7E7E7;
+	color: #4C4C4C;
+}
+
+#upperHorizontalBar a {
+	color: #004080;
+}
+
+#upperHorizontalBar a:visited {
+	color: #004080;
+}
+
+#upperHorizontalBar a:hover {
+	color: #6699CC;
+}
+
+#upperHorizontalBar a:active {
+	color: #6699CC;
+}
+
+#middleHorizontalBar {
+	background-color: #E7E7E7;
+	color: #4C4C4C;
+}
+
+#middleHorizontalBar a {
+	color: #004080;
+}
+
+#middleHorizontalBar a:visited {
+	color: #004080;
+}
+
+#middleHorizontalBar a:hover {
+	color: #6699CC;
+}
+
+#middleHorizontalBar a:active {
+	color: #6699CC;
+}
+
+#lowerHorizontalBar {
+	background-color: #E7E7E7;
+	color: #4C4C4C;
+}
+
+#lowerHorizontalBar a {
+	color: #004080;
+}
+
+#lowerHorizontalBar a:visited {
+	color: #004080;
+}
+
+#lowerHorizontalBar a:hover {
+	color: #9C9C9C;
+}
+
+#lowerHorizontalBar a:active {
+	color: #9C9C9C;
+}
+
+#bannerWrapper {
+	border: 1px solid #DCDCDC;
+	background-color: #FFFFFF;
+}
+
+#banner {
+	background-color: #2C2C2C;
+}
+
+#bannerContentBox {
+	color: #EAEAEA;
+}
+
+#bannerContentBox h1,
+#bannerContentBox h2,
+#bannerContentBox h3,
+#bannerContentBox h4,
+#bannerContentBox h5,
+#bannerContentBox h6 {
+	color: #EAEAEA;
+}
+
+#bannerContentBox a {
+	color: #5E5E5E;
+}
+
+#bannerContentBox a:visited {
+	color: #5E5E5E;
+}
+
+#bannerContentBox a:hover {
+	color: #EAEAEA;
+}
+
+#bannerContentBox a:active {
+	color: #EAEAEA;
+}
+
+#siteTitle h1 a,
+#siteTitle h1 a:visited {
+	color: #333333;
+}
+
+#siteTitle h1 a:hover,
+#siteTitle h1 a:active {
+	color: #333333;
+}
+
+#siteSlogan h2 {
+	color: #9C9C9C;
+}
+
+#content {
+	color: #5E5E5E;
+}
+
+.blog-entry-body,
+.filesharing-item {
+	border-bottom: 1px solid #EAEAEA;	
+}
+
+aside {
+	border-left-color: #FFFFFF;
+	border-right-color: #FFFFFF;
+}
+
+#field {
+	border: 1px solid #CCCCCC !important;
+	color: #777777;
+}
+
+#button {
+	background: #333333;
+	border: 1px solid #333333;
+	color: #FFFFFF;
+}
+
+#nav li a,
+#nav li p,
+#nav li p:hover,
+#megamenu li a,
+#megamenu li p,
+#megamenu li p:hover {
+	color: #777777;
+}
+
+#nav li a:hover,
+#megamenu li a:hover {
+	color: #A9A9A9;
+}
+
+#nav li a:active,
+#megamenu li a:active {
+	color: #A9A9A9;
+}
+
+#nav ul li .current,
+#nav ul li .current:hover,
+#nav ul li .currentAncestor,
+#nav ul li .currentAncestor:hover,
+#megamenu ul li .current,
+#megamenu ul li .current:hover,
+#megamenu ul li .currentAncestor,
+#megamenu ul li .currentAncestor:hover {
+	color: #000000;
+}
+
+#nav ul ul,
+#nav ul ul ul,
+#nav ul ul ul ul,
+#nav ul ul ul ul ul,
+#megamenu ul ul,
+#megamenu ul ul ul,
+#megamenu ul ul ul ul,
+#megamenu ul ul ul ul ul {
+	background: #FFFFFF;
+}
+
+#nav ul ul li,
+#nav ul ul ul li {
+	border-left: 1px solid #EAEAEA;
+	border-right: 1px solid #EAEAEA;
+	border-bottom: 1px solid #EAEAEA;
+}
+
+#megamenu ul ul {
+	border-left: 1px solid #EAEAEA;
+	border-right: 1px solid #EAEAEA;
+	border-bottom: 1px solid #EAEAEA;
+}
+
+#nav ul ul li a,
+#nav ul ul li p,
+#nav ul ul li p:hover,
+#megamenu ul ul li a,
+#megamenu ul ul li p,
+#megamenu ul ul li p:hover {
+	color: #777777;
+}
+
+#nav ul ul li a:hover,
+#megamenu ul ul li a:hover {
+	color: #A9A9A9;
+}
+
+#nav ul ul li a:active,
+#megamenu ul ul li a:active {
+	color: #A9A9A9;
+}
+
+#nav ul ul li .current,
+#nav ul ul li .current:hover,
+#nav ul ul li .currentAncestor,
+#nav ul ul li .currentAncestor:hover,
+#megamenu ul ul li .current,
+#megamenu ul ul li .current:hover,
+#megamenu ul ul li .currentAncestor,
+#megamenu ul ul li .currentAncestor:hover {
+	color: #000000;
+}
+
+footer {
+	background-color: #D5D5D5;
+	border-top: 1px solid #AAAAAA;
+}
+
+#footer {
+	color: #585858;
+}
+
+#footer a,
+#myExtraContent10 a {
+	color: #FFFFFF;
+}
+
+#footer a:visited,
+#myExtraContent10 a:visited {
+	color: #FFFFFF;
+}
+
+#footer a:hover,
+#myExtraContent10 a:hover {
+	color: #6699CC;
+}
+
+#footer a:active,
+#myExtraContent10 a:active {
+	color: #6699CC;
+}
+
+#footerNav a,
+#footerNav p  {
+	color: #FFFFFF;
+}
+
+#footerNav a:visited {
+	color: #FFFFFF;
+}
+
+
+#footerNav a:hover {
+	color: #6699CC;
+}
+
+#footerNav a:active {
+	color: #6699CC;
+}
+
+#sidebarTitle h3 {
+	color: #333333;
+}
+
+#sidebar {
+	color: #777777;
+}
+
+#sidebar a,
+#pluginSidebar a {
+	color: #006699;
+}
+
+#sidebar a:hover,
+#pluginSidebar a:hover {
+	color: #993300;
+}
+
+#sidebar a:active,
+#pluginSidebar a:active {
+	color: #993300;
+}
+
+#sidebar a:visited,
+#pluginSidebar a:visited {
+	color: #006699;
+}
+
+#breadcrumb {
+	color: #ADADAD;
+}
+
+#breadcrumb a:link,
+#breadcrumb p {
+	color: #FFFFFF;
+}
+
+#breadcrumb a:visted {
+	color: #FFFFFF;
+}
+
+#breadcrumb a:hover {
+	color: #6699CC;	
+}
+
+#breadcrumb a:active {
+	color: #6699CC;
+}
+
+h1 {
+	color: #333333;
+}
+
+h2 {
+	color: #333333;
+}
+
+h3 {
+	color: #333333;
+}
+
+h4 {
+	color: #333333;
+}
+
+h5 {
+	color: #333333;
+}
+
+h6 {
+	color: #333333;
+}
+
+blockquote {
+	color: #191919;
+	border-left: 2px solid #CCCCCC;
+	background: #EAEAEA;
+}
+
+.form-input-field {
+	border: 1px solid #A1A1A1;
+	background: #FFFFFF;
+}
+
+.form-input-field:focus {
+	border: 1px solid #993300;
+	background: #F4F4F4;
+}

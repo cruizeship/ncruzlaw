@@ -1,0 +1,26 @@
+/* @option user-selected #navigation menu position setting */
+
+/* Width + 41px */
+#nav ul ul {
+	width: 191px;
+}
+
+/* Width */
+#nav ul ul li {
+	width: 150px;
+}
+
+#nav ul ul li a,
+#nav ul ul li p {
+	width: 150px;
+}
+
+/* Width + 42px */
+#nav ul ul ul {
+	width: 192px;
+}
+
+/* Width + 40px */	
+#nav ul ul ul {
+	left: 190px;
+}

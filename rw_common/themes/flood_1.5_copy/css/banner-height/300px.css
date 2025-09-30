@@ -1,0 +1,9 @@
+/* @option User selected banner height setting */
+
+#bannerWrapper {
+	display: block;
+}
+
+#banner {
+	height: 300px;
+}
